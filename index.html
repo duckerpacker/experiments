@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ducker Packer | Rocky Ducker Travel Co.</title>
+  <meta name="description" content="Official home of Ducker Packer and Rocky Ducker Travel Co. Adventures bridging North America and Thailand.">
+  <link rel="icon" type="image/png" href="/favicon.jpg">
+  <style>
+    :root {
+      --forest: #244b3c;
+      --forest-dark: #183429;
+      --boot-red: #d93829;
+      --boot-red-hover: #b82b1e;
+      --cream: #faf8f5;
+      --text-main: #1f2924;
+      --text-muted: #5a6660;
+      --border: #e3dfd7;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--cream);
+      color: var(--text-main);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+      line-height: 1.6;
+    }
+
+    .card {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      max-width: 480px;
+      width: 100%;
+      padding: 40px 32px;
+      text-align: center;
+      box-shadow: 0 12px 32px rgba(24, 52, 41, 0.06);
+    }
+
+    .logo-wrap {
+      width: 140px;
+      height: 140px;
+      margin: 0 auto 20px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .logo-wrap img {
+      max-width: 100%;
+      max-height: 100%;
+      object-fit: contain;
+      border-radius: 16px;
+    }
+
+    .badge {
+      display: inline-block;
+      background: #eef4f1;
+      color: var(--forest);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 6px 12px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+
+    h1 {
+      font-size: 28px;
+      font-weight: 800;
+      color: var(--forest-dark);
+      letter-spacing: -0.02em;
+      margin-bottom: 10px;
+    }
+
+    p {
+      color: var(--text-muted);
+      font-size: 15px;
+      margin-bottom: 28px;
+    }
+
+    .links {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 15px;
+      padding: 14px 20px;
+      border-radius: 12px;
+      transition: transform 0.15s ease, background-color 0.15s ease, border-color 0.15s ease;
+    }
+
+    .btn:active {
+      transform: scale(0.98);
+    }
+
+    .btn-primary {
+      background-color: var(--boot-red);
+      color: #ffffff;
+    }
+
+    .btn-primary:hover {
+      background-color: var(--boot-red-hover);
+    }
+
+    .btn-secondary {
+      background-color: #ffffff;
+      color: var(--forest-dark);
+      border: 1.5px solid var(--border);
+    }
+
+    .btn-secondary:hover {
+      border-color: var(--forest);
+      background-color: #f6f9f7;
+    }
+
+    footer {
+      margin-top: 28px;
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+  </style>
+</head>
+<body>
+
+  <main class="card">
+    <div class="logo-wrap">
+      <img src="/logo.png" alt="Rocky Ducker Hiking Duck Mascot">
+    </div>
+
+    <span class="badge">North America &bull; Thailand</span>
+    <h1>Ducker Packer</h1>
+    <p>Duck out of the ordinary. Tailored outdoor adventures, mountain trails, and hidden gems bridging North America and Thailand.</p>
+
+    <div class="links">
+      <a href="https://rockyducker.com" class="btn btn-primary" target="_blank" rel="noopener">
+        Explore RockyDucker.com
+      </a>
+      <a href="https://instagram.com" class="btn btn-secondary" target="_blank" rel="noopener">
+        Instagram (@rockyducker)
+      </a>
+      <a href="https://tiktok.com" class="btn btn-secondary" target="_blank" rel="noopener">
+        TikTok (@rockyducker)
+      </a>
+    </div>
+
+    <footer>
+      &copy; 2026 Ducker Packer &amp; Rocky Ducker Travel Co.
+    </footer>
+  </main>
+
+</body>
+</html>
